@@ -84,6 +84,7 @@ ls -lh dist/
 # Output: dist/narvl-0.1.0-py3-none-any.whl -> 53.8 KB (0.051 MB)
 ```
 
+[![Architecture diagram of rakeshsaripilly/winnow](https://gitdiagram.com/rakeshsaripilly/winnow/diagram.png)](https://gitdiagram.com/rakeshsaripilly/winnow?utm_source=readme&utm_medium=picture)
 ---
 
 ## 🚀 Quick Start Guide
